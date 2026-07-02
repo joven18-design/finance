@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- A minimalist coin / currency mark, centered in the adaptive icon safe zone. -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,30 C40.7,30 30,40.7 30,54 C30,67.3 40.7,78 54,78 C67.3,78 78,67.3 78,54 C78,40.7 67.3,30 54,30 Z M54,38 C62.8,38 70,45.2 70,54 C70,62.8 62.8,70 54,70 C45.2,70 38,62.8 38,54 C38,45.2 45.2,38 54,38 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M51.5,44 L56.5,44 L56.5,49 L62,49 L62,53.5 L56.5,53.5 L56.5,58.5 L62,58.5 L62,63 L56.5,63 L56.5,66 L51.5,66 L51.5,63 L46,63 L46,58.5 L51.5,58.5 L51.5,53.5 L46,53.5 L46,49 L51.5,49 Z" />
+</vector>
